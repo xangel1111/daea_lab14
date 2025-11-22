@@ -1,0 +1,7 @@
+.vs/
+.vscode/
+*.user
+*.suo
+*.vsidx
+*.userosscache
+*.sln.docstates
